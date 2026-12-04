@@ -1,9 +1,16 @@
+<!DOCTYPE html>
 <html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google Maps TypeScript</title>
+    <style>
+      html, body { height: 100%; margin: 0; }
+    </style>
+  </head>
   <body>
     <div id="map" style="height: 100%;"></div>
-    <!-- If map is not showing change 100% to 100vh-->
-    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=Function.prototype"></script>
-    <script type="module" src="./src/index.ts"></script>
-    </div>
+    <script src="https://maps.googleapis.com/maps/api/js?key=%VITE_GOOGLE_MAPS_API_KEY%&callback=Function.prototype"></script>
+    <script type="module" src="/src/index.ts"></script>
   </body>
 </html>
